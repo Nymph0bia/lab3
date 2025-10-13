@@ -13,10 +13,6 @@
  */
 /* universal */
 
-body {
-  padding-top: 60px;
-}
-
 section {
   overflow: auto;
 }
@@ -136,4 +132,8 @@ header {
 .cool_image{
   display: grid;
   justify-content: center;
+}
+
+.subpage{
+  padding-top: 30px;
 }
