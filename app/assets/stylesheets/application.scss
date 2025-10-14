@@ -1,3 +1,4 @@
+// Entry point for your Sass build
 /*
  * This is a manifest file that'll be compiled into application.css.
  *
@@ -137,3 +138,27 @@ header {
 .subpage{
   padding-top: 30px;
 }
+
+/* mixins, variables, etc. */
+
+$gray-medium-light: #eaeaea;
+
+@mixin box_sizing {
+  -moz-box-sizing:    border-box;
+  -webkit-box-sizing: border-box;
+  box-sizing:         border-box;
+}
+
+/* miscellaneous */
+
+.debug_dump {
+background-color: #eaeaea;
+  border: 5px solid #ccc;        
+  border-radius: 10px;    
+  clear: both;
+  float: left;
+  width: 100%;
+  margin-top: 45px;
+  @include box_sizing;
+}
+ 

@@ -18,7 +18,7 @@
     <link rel="icon" href="/icon.svg" type="image/svg+xml">
     <link rel="apple-touch-icon" href="/icon.png">
 
-    <%= stylesheet_link_tag :app, "data-turbo-track": "reload" %>
+    <%= stylesheet_link_tag "application", "data-turbo-track": "reload" %>
     <%= javascript_importmap_tags %>
     <%= render 'layouts/shim' %>
   </head>
@@ -41,6 +41,11 @@
     <div class="container">
       <%= yield %>
       <%= render 'layouts/footer' %>
+      <% if Rails.env.development? %>
+      <pre class="debug_dump">
+      <%= YAML.dump(params.to_unsafe_h) %>
+      </pre>
+      <% end %>
     </div>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   </body>
