@@ -13,3 +13,11 @@ module ActiveSupport
     # Add more helper methods to be used by all tests here...
   end
 end
+class ActiveSupport::TestCase
+  fixtures :all
+
+  # Возвращает true, если тестовый пользователь осуществил вход.
+  def is_logged_in?
+    !session[:user_id].nil?
+  end
+end

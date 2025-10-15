@@ -19,4 +19,6 @@ class UsersSignupTest < ActionDispatch::IntegrationTest
     assert_select 'h1', 'Sign up' 
     assert_select 'div.alert'     
   end
+
+  
 end
